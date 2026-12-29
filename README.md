@@ -1,7 +1,6 @@
 # NumiOS
 [![Swift Package Manager](https://img.shields.io/badge/Swift_Package_Manager-compatible-brightgreen.svg?style=flat)](https://github.com/younatics/NumiOS/blob/master/Package.swift)
-[![CocoaPods](https://img.shields.io/cocoapods/v/NumiOS.svg?style=flat)](https://cocoapods.org/pods/NumiOS)
-[![Platform](https://img.shields.io/badge/platform-iOS%2013%2B-blue.svg?style=flat)](https://github.com/younatics/NumiOS/blob/master/Package.swift)
+[![Platform](https://img.shields.io/badge/platform-iOS%2015%2B-blue.svg?style=flat)](https://github.com/younatics/NumiOS/blob/master/Package.swift)
 [![Swift 6](https://img.shields.io/badge/Swift-6.0-orange.svg?style=flat)](https://www.swift.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat)](https://github.com/younatics/NumiOS/blob/master/LICENSE)
 
@@ -10,7 +9,7 @@
 
 ## Requirements
 
-`NumiOS` uses Swift tools 6.0 and requires iOS 15.0 or later with Swift Package Manager or CocoaPods.
+`NumiOS` uses Swift tools 6.0 and requires iOS 15.0 or later with Swift Package Manager.
 
 ## Installation
 
@@ -28,15 +27,6 @@ Or add it to your `Package.swift`:
 dependencies: [
     .package(url: "https://github.com/younatics/NumiOS.git", from: "1.0.0")
 ]
-```
-
-### CocoaPods
-
-NumiOS 1.0.0 is available through [CocoaPods](https://cocoapods.org). To install
-it, simply add the following line to your Podfile:
-
-```ruby
-pod 'NumiOS', '1.0.0'
 ```
 
 ## Usage
