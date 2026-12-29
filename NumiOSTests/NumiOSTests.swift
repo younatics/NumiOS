@@ -602,6 +602,12 @@ class NumiOSTests: XCTestCase {
         XCTAssertEqual(output, answer)
     }
     
+    func testArgmax() {
+        XCTAssertEqual(NumiOS.argmax([3, 9, 2, 9]), 1)
+        XCTAssertEqual(NumiOS.argmax([[1, 2, 3], [7.5, 0, 4]]), 3)
+        XCTAssertNil(NumiOS.argmax([]))
+    }
+
     func testMean() {
         var input: [Any] = [0, 1, 2, 3]
         var outputInt: Int = NumiOS.mean(input)

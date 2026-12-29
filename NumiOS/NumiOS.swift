@@ -227,6 +227,16 @@ public class NumiOS: NSObject {
         return Array(returnArray) as! [[T]]
     }
     
+    /// Index of the largest value in the flattened array, the first one on a tie. `nil` for an empty array.
+    /// see more details in https://docs.scipy.org/doc/numpy/reference/generated/numpy.argmax.html
+    public class func argmax(_ array: Array<Any>) -> Int? {
+        func flatten(_ elements: Array<Any>) -> [Double] {
+            return elements.flatMap { ($0 as? Array<Any>).map(flatten) ?? [castToDouble($0)].compactMap { $0 } }
+        }
+        let values = flatten(array)
+        return values.max().flatMap { values.firstIndex(of: $0) }
+    }
+
     /// see more details in https://docs.scipy.org/doc/numpy/reference/generated/numpy.mean.html
     public class func mean(_ array: Array<Any>) -> Int {
         return mean(array, initialValue: 0, castToType: castToInt)
